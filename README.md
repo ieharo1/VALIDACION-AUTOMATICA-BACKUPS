@@ -1,28 +1,41 @@
-# Aprendiendo-a-escribir-por-consola
+# 💻 Aprendiendo a Escribir por Consola
 
-Proyecto para aprender a escribir por consola.
+Proyecto para aprender a escribir por consola desarrollado por **Isaac Esteban Haro Torres**.
 
-## Descripción
+---
+
+## 📝 Descripción
 
 Aplicación que ayuda a practicar y mejorar la habilidad de escribir por línea de comandos.
 
-## Características
+---
+
+## ✨ Características
 
 - Ejercicios de escritura
 - Práctica de comandos
 - Mejora de velocidad y precisión
 
-## Stack Tecnológico
+---
+
+## 🛠️ Stack Tecnológico
 
 - Python
 - Terminal/Consola
 
-## Autor
+---
 
-🧑‍💻 **Isaac Haro**
+## 👨‍💻 Desarrollado por Isaac Esteban Haro Torres
 
-Ingeniero en Sistemas · Full Stack · Automatización · Data
+**Ingeniero en Sistemas · Full Stack · Automatización · Data**
 
-## Licencia
+- 📧 Email: zackharo1@gmail.com
+- 📱 WhatsApp: 098805517
+- 💻 GitHub: https://github.com/ieharo1
+- 🌐 Portafolio: https://ieharo1.github.io/portafolio-isaac.haro/
 
-MIT — contribuciones bienvenidas 🚀
+---
+
+## 📄 Licencia
+
+© 2026 Isaac Esteban Haro Torres - Todos los derechos reservados.
