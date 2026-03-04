@@ -1,4 +1,4 @@
-﻿# Validacion Automatica de Backups - Documentacion Operativa
+﻿# Validacion Automatica de Backups
 
 Script principal: `backup-validation.ps1`
 
